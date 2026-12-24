@@ -105,6 +105,9 @@ h1,h2,h3{font-weight:800;letter-spacing:-.045em;line-height:.92;text-wrap:balanc
 .row.sets{gap:clamp(20px,2.4vw,40px)}   /* so three screens read as one set */
 .strip{margin-top:var(--gap);overflow-x:auto}
 .strip img{height:auto;width:100%}
+.strip.duo{display:flex;gap:var(--gap)}
+.strip.duo img{flex:1 1 0;min-width:0;aspect-ratio:1}
+.strip.duo img+img{flex-grow:3;aspect-ratio:3}
 .cap{padding:9px var(--pad) 0;font-size:14px;line-height:1.4;color:var(--mute)}
 .play{position:absolute;left:0;bottom:0;background:#000;color:#fff;padding:9px 13px 8px;font-size:15px;line-height:1.2}
 a:hover>.play{background:var(--sig);color:#000}
@@ -136,6 +139,7 @@ a:hover>.play{background:var(--sig);color:#000}
   .who{grid-column:1/-1}
   .top .big{display:contents}
   .menu .art{display:none}
+  .motion.away{visibility:hidden}
   .wall{grid-template-columns:1fr 1fr;grid-auto-rows:50cqw;
     grid-template-areas:"porter porter" "porter porter" "yatra suero" "yatra joey" "blake blake" "blake blake" "mindful bsmnt" "tqm beshken" "adworld outsideworld" "more more"}
   .split,.split.flip,.film,.under,.about{grid-template-columns:1fr}
@@ -155,6 +159,7 @@ a:hover>.play{background:var(--sig);color:#000}
   .row>*{aspect-ratio:var(--mar,var(--ar))}
   .row>.wide{grid-column:1/-1}
   .strip img{width:auto;height:300px;max-width:none}
+  .strip.duo img,.strip.duo img+img{flex:none}
   .row>.deskonly{display:none}
   .row.sets{gap:var(--gap)}
   .pairs{grid-template-columns:1fr 1fr;row-gap:28px}
@@ -179,7 +184,7 @@ a:hover>.play{background:var(--sig);color:#000}
 <nav class="menu" aria-label="Main">
   <a class="skull" href="#top" aria-label="Back to the top"><video muted loop playsinline preload="none" poster="media/skull_spin.jpg" data-src="media/skull_spin.mp4" aria-hidden="true"></video></a>
   <a class="art" href="#top" aria-current="page">(Art)</a>
-  <a href="https://pedrotqm.com">(Music)</a>
+  <a href="https://pedrotqm.com/music">(Music)</a>
   <a class="sp" href="#work">Work</a>
   <a href="#about">About</a>
   <a href="pedro_bello_cv.pdf">CV</a>
@@ -207,7 +212,7 @@ a:hover>.play{background:var(--sig);color:#000}
 <!-- 1 -->
 <section class="case" id="porter">
   <div class="split">
-    <div class="art"><img loading="lazy" src="media/porter_board.jpg" alt="The character in several 3D versions, playing guitar, over a photo of two people leaning on the giant inflatable of it"></div>
+    <div><div class="art"><img loading="lazy" src="media/porter_face.jpg" alt="The SMILE! :D album cover: a close-up of the giant glossy inflatable, with big black cartoon eyes and red hair"></div><p class="cap">The album cover.</p></div>
     <div class="side">
       <h2>Porter Robinson</h2>
       <p class="what"><b>SMILE! :D</b><br>Album character, 2023–24</p>
@@ -216,11 +221,11 @@ a:hover>.play{background:var(--sig);color:#000}
         <p>Porter commissioned the character from me, and I worked on it with Lara Reyes, first in drawings and then in Blender. Bradley &amp; Pablo were our creative directors.</p>
         <p>The character went on tour, and the inflatable stood at a Maison Kitsuné pop-up on Sunset Blvd. People made memes and fan art, and there’s a piñata.</p>
       </div>
-      <dl class="facts"><dt>Made with</dt><dd>Drawing, Blender</dd><dt>With</dt><dd>Bradley &amp; Pablo, Lara Reyes</dd></dl>
+      <dl class="facts"><dt>My part</dt><dd>The character, first in drawings and then in Blender</dd><dt>Made with</dt><dd>Drawing, Blender</dd><dt>With</dt><dd>Lara Reyes (character), Bradley &amp; Pablo (creative direction)</dd></dl>
     </div>
   </div>
-  <div class="strip" tabindex="0" role="region" aria-label="Process, scroll sideways"><img loading="lazy" src="media/porter_process.jpg" alt="Process board: first sketches, rejected proportions, then 3D versions with different hair, clothes and faces"></div>
-  <p class="cap">First sketches on the left, later versions on the right.</p>
+  <div class="strip duo" tabindex="0" role="region" aria-label="Process, scroll sideways"><img loading="lazy" src="media/porter_board.jpg" alt="The character in several 3D versions, playing guitar, over a photo of two people leaning on the giant inflatable of it"><img loading="lazy" src="media/porter_process.jpg" alt="Process board: first sketches, rejected proportions, then 3D versions with different hair, clothes and faces"></div>
+  <p class="cap">3D versions over a photo of the inflatable, then the process, from first sketches to later versions.</p>
 </section>
 
 <!-- 2 -->
@@ -235,7 +240,7 @@ a:hover>.play{background:var(--sig);color:#000}
         <p>I drew the storyboard for this 83-second vertical short, then directed and animated it, with Pablo Fresco as creative director. The puppets have photo heads and drive a blue convertible around a miniature town, and I mixed AI image and video tools with Blender and After Effects to make it.</p>
         <p>My experimental AI movie has 1.1 million views on Instagram.</p>
       </div>
-      <dl class="facts"><dt>Made with</dt><dd>Higgsfield, Krea, Midjourney, Blender, After Effects, Premiere, Photoshop</dd><dt>With</dt><dd>Pablo Fresco (creative direction)</dd><dt>See it</dt><dd><a href="https://www.instagram.com/reel/DZvZCwnh7up/">On Yatra’s Instagram</a></dd></dl>
+      <dl class="facts"><dt>My part</dt><dd>Storyboard, direction and animation</dd><dt>Made with</dt><dd>Higgsfield, Krea, Midjourney, Blender, After Effects, Premiere, Photoshop</dd><dt>With</dt><dd>Pablo Fresco (creative direction)</dd><dt>See it</dt><dd><a href="https://www.instagram.com/reel/DZvZCwnh7up/">On Yatra’s Instagram</a></dd></dl>
       <div class="row">
         <img loading="lazy" style="--ar:.5625" src="media/yatra_still_1.jpg" alt="Miniature bay at night with a pink moon and a giant sleeping woman made of clay">
         <img loading="lazy" style="--ar:.5625" src="media/yatra_still_2.jpg" alt="The blue convertible parked in a miniature town with cotton clouds">
@@ -270,7 +275,7 @@ a:hover>.play{background:var(--sig);color:#000}
     <div class="words">
       <p>The cover is our version of that, and we made it really fast, before we knew what the album was called. I also directed his video for “Me &amp; Mary,” and I painted cartoons on paper for a live one at Baby’s All Right.</p>
       <p>Perfectly Imperfect premiered the video, and the cover ended up in Apple Music’s office. Stem interviewed the two of us about it for “Under the Covers.”</p>
-      <dl class="facts"><dt>Made with</dt><dd>Photo, Blender, Photoshop, video, paint on paper</dd><dt>Read it</dt><dd><a href="https://stemdistribution.substack.com/p/under-the-covers-009-featuring-blaketheman1000">Blake and I on the cover, in Stem</a></dd><dt>See it</dt><dd><a href="https://www.instagram.com/perfectlyimperfect/reel/DSnYxtqCXbR/">The premiere at Perfectly Imperfect</a><br><a href="https://www.youtube.com/watch?v=QkPJNMyHKDg">The live video with my cartoons</a></dd></dl>
+      <dl class="facts"><dt>My part</dt><dd>Making the cover with Blake, directing the video, painting the cartoons</dd><dt>Made with</dt><dd>Photo, Blender, Photoshop, video, paint on paper</dd><dt>Read it</dt><dd><a href="https://stemdistribution.substack.com/p/under-the-covers-009-featuring-blaketheman1000">Blake and I on the cover, in Stem</a></dd><dt>See it</dt><dd><a href="https://www.instagram.com/perfectlyimperfect/reel/DSnYxtqCXbR/">The premiere at Perfectly Imperfect</a><br><a href="https://www.youtube.com/watch?v=QkPJNMyHKDg">The live video with my cartoons</a></dd></dl>
     </div>
   </div>
   <div class="row">
@@ -296,7 +301,7 @@ a:hover>.play{background:var(--sig);color:#000}
     <div class="words">
       <p>I did the visuals for the suero stage with Caterina AF and Jotapepsi. There are a lot of hands showing you seashells and crab claws, which is very different from the Blender work I’d been making for so long.</p>
       <p>Arca, Bad Gyal, Rick Ross, and Yung Lean &amp; Bladee played on that stage in October 2024. Nick León and DJ Python curated it.</p>
-      <dl class="facts"><dt>Made with</dt><dd>Video, clay, soap, ice</dd><dt>With</dt><dd>Caterina AF, Jotapepsi, Alberto Checa (molds)</dd><dt>See it</dt><dd><a href="https://www.instagram.com/p/DBeg1y8xchb/">The visuals on Instagram</a></dd></dl>
+      <dl class="facts"><dt>My part</dt><dd>The visuals on all three screens, in a team of three</dd><dt>Made with</dt><dd>Video, clay, soap, ice</dd><dt>With</dt><dd>Caterina AF and Jotapepsi (visuals), Alberto Checa (molds)</dd><dt>See it</dt><dd><a href="https://www.instagram.com/p/DBeg1y8xchb/">The visuals on Instagram</a></dd></dl>
     </div>
   </div>
   <div class="row"><video class="wide" muted loop playsinline preload="none" style="--ar:3.239" data-poster="media/suero_sun.jpg" data-src="media/suero_sun.mp4" role="img" aria-label="Three screens: a neon sun with a smile over a sea that changes color, between two palm trees"></video></div>
@@ -322,7 +327,7 @@ a:hover>.play{background:var(--sig);color:#000}
     <div class="words">
       <p>Dylan Gee and I directed it, and I animated and edited it alone. There’s a 3D girl on the left with a sunset behind her, and on the right real people do the same moves on a light-up floor in an arcade.</p>
       <p>Dance Arts Center is Nicolette Norgaard’s solo project, and the video came out in September 2025.</p>
-      <dl class="facts"><dt>Made with</dt><dd>Blender, After Effects, Premiere</dd><dt>With</dt><dd>Dylan Gee (director, camera), Nicolette Norgaard (song)</dd><dt>Dancing</dt><dd>Wayne Gee, Kim Norgaard, Cal Brady (dance captain), Ky Newman, Zach Michel, Nicolas Rastvortseva and me</dd></dl>
+      <dl class="facts"><dt>My part</dt><dd>Co-direction, plus all the animation and editing</dd><dt>Made with</dt><dd>Blender, After Effects, Premiere</dd><dt>With</dt><dd>Dylan Gee (director, camera), Nicolette Norgaard (song)</dd><dt>Dancing</dt><dd>Wayne Gee, Kim Norgaard, Cal Brady (dance captain), Ky Newman, Zach Michel, Nicolas Rastvortseva and me</dd></dl>
     </div>
   </div>
   <div class="row"><video class="wide" muted loop playsinline preload="none" style="--ar:1.7778;--mar:1.7778" data-poster="media/joey_room.jpg" data-src="media/joey_room.mp4" role="img" aria-label="The girl’s room is a small set floating in the dark. The camera flies in while she dances next to a skeleton in a pink armchair"></video></div>
@@ -357,7 +362,7 @@ a:hover>.play{background:var(--sig);color:#000}
         <p>First I drew the robot, then I modeled and animated it in 3D. The other cat is a mad scientist who hosts the launch video, which I made in Blender and After Effects.</p>
         <p>The robot became the mascot of B3’s game arcade. It’s simple on purpose, so players can make their own jokes with it.</p>
       </div>
-      <dl class="facts"><dt>Made with</dt><dd>Drawing, Blender, After Effects</dd></dl>
+      <dl class="facts"><dt>My part</dt><dd>The robot cat, from drawing to animated 3D model, and the launch video</dd><dt>Made with</dt><dd>Drawing, Blender, After Effects</dd></dl>
     </div>
   </div>
   <div class="row">
@@ -384,7 +389,7 @@ a:hover>.play{background:var(--sig);color:#000}
     <div class="words">
       <p>People picked a body and clothes and got their own 3D character. I was the creative director, with five 3D artists on my team, and I did the animation as well.</p>
       <p>Our launch with the Rainbow app had about 380 things to wear. We ran a digital fashion week and threw parties in New York and Los Angeles.</p>
-      <dl class="facts"><dt>Made with</dt><dd>Blender, After Effects</dd><dt>Lead graphic designer</dt><dd>@archive.santangelo</dd><dt>3D artists</dt><dd>@gf.survivor, @super.kaiju, @kuneh0s</dd><dt>Animator</dt><dd>@newmillynow</dd><dt>Concept artists</dt><dd>@jodofo, @kuneh0s</dd><dt>Illustrator</dt><dd>@cam.collins</dd><dt>Developers</dt><dd>@neetworth, @ezra.goss</dd><dt>And</dt><dd>many more</dd></dl>
+      <dl class="facts"><dt>My part</dt><dd>Creative direction for a team of five 3D artists, plus animation</dd><dt>Made with</dt><dd>Blender, After Effects</dd><dt>Lead graphic designer</dt><dd>@archive.santangelo</dd><dt>3D artists</dt><dd>@gf.survivor, @super.kaiju, @kuneh0s</dd><dt>Animator</dt><dd>@newmillynow</dd><dt>Concept artists</dt><dd>@jodofo, @kuneh0s</dd><dt>Illustrator</dt><dd>@cam.collins</dd><dt>Developers</dt><dd>@neetworth, @ezra.goss</dd><dt>And</dt><dd>many more</dd></dl>
     </div>
   </div>
   <div class="row">
@@ -407,7 +412,7 @@ a:hover>.play{background:var(--sig);color:#000}
         <p>I’ve worked with Henry Solomon and Logan Kane since 2021, on two covers, vinyl labels, a 5-color screenprinted shirt and the “Hits!” video. The animals are ink drawings I did for <i>Outside World 3</i>, which also has photos by Jolson Diaz.</p>
         <p>The vinyl came out on Minaret Records in 2024 with my name on the sleeve.</p>
       </div>
-      <dl class="facts"><dt>Made with</dt><dd>Ink, mixed media, 5-color screenprint</dd><dt>With</dt><dd>Jolson Diaz (photos)</dd><dt>See it</dt><dd><a href="https://www.youtube.com/watch?v=rewL256qZaw">“Hits!” on YouTube</a></dd></dl>
+      <dl class="facts"><dt>My part</dt><dd>Two covers, the vinyl labels, the shirt and the “Hits!” video</dd><dt>Made with</dt><dd>Ink, mixed media, 5-color screenprint</dd><dt>With</dt><dd>Jolson Diaz (photos)</dd><dt>See it</dt><dd><a href="https://www.youtube.com/watch?v=rewL256qZaw">“Hits!” on YouTube</a></dd></dl>
     </div>
   </div>
   <div class="row">
@@ -430,7 +435,7 @@ a:hover>.play{background:var(--sig);color:#000}
         <p>I did all of this one myself, creative direction and 3D included. The animated video for “Social Suicide” has more characters, like a leopard-print creature and a green bear.</p>
         <p>My art is on the album and on two singles, “MIA” and “Hourglass.” The video came out in January 2022.</p>
       </div>
-      <dl class="facts"><dt>Made with</dt><dd>3D modeling and animation</dd><dt>See it</dt><dd><a href="https://www.youtube.com/watch?v=Z2B4ewSRvEo">“Social Suicide” on YouTube</a></dd></dl>
+      <dl class="facts"><dt>My part</dt><dd>All of it: three covers and the animated video</dd><dt>Made with</dt><dd>3D modeling and animation</dd><dt>See it</dt><dd><a href="https://www.youtube.com/watch?v=Z2B4ewSRvEo">“Social Suicide” on YouTube</a></dd></dl>
     </div>
   </div>
   <div class="row">
@@ -460,7 +465,7 @@ a:hover>.play{background:var(--sig);color:#000}
     <div class="words">
       <p>They sing in Spanish, and I make both the characters and the songs. There’s Tigrita, a ghost in a white mask, and Infinito, a three-headed dog who lives on the album’s back cover.</p>
       <p><i>Te Quiero Infinito</i> came out October 2, 2026, and Spotify has “Europa” on Fresh Finds Experimental. The band also opens <i>Miracle</i>, a compilation of Los Angeles music.</p>
-      <dl class="facts"><dt>Made with</dt><dd>Blender, Ableton, masks, a Panasonic HPX170</dd><dt>Hear it</dt><dd><a href="https://pedrotqm.com">pedrotqm.com</a></dd><dt>Also on</dt><dd><a href="https://www.instagram.com/p/DJ120cMtsEU/?img_index=5">Miracle (Los Angeles), a compilation</a></dd></dl>
+      <dl class="facts"><dt>My part</dt><dd>The characters and the songs</dd><dt>Made with</dt><dd>Blender, Ableton, masks, a Panasonic HPX170</dd><dt>Hear it</dt><dd><a href="https://open.spotify.com/track/76NB7tgU1H8cB16lePUUJZ">“Europa” on Spotify</a><br><a href="https://pedrotqm.com/music">pedrotqm.com/music</a></dd><dt>Also on</dt><dd><a href="https://www.instagram.com/p/DJ120cMtsEU/?img_index=5">Miracle (Los Angeles), a compilation</a></dd></dl>
     </div>
   </div>
 </section>
@@ -468,7 +473,7 @@ a:hover>.play{background:var(--sig);color:#000}
 <section class="block more" id="more">
   <h2>More</h2>
   <div class="row">
-    <a class="wide" style="--ar:1.3333" href="https://www.youtube.com/watch?v=y-BInadG5WQ"><img loading="lazy" src="https://i.ytimg.com/vi/y-BInadG5WQ/maxresdefault.jpg" alt="Still from Fat Nick, New Opps"><span class="tag"><b>Fat Nick, “New Opps”</b>Director, 2.4M views. Animated with Harrison Fishman</span></a>
+    <a class="wide" style="--ar:1.3333" href="https://www.youtube.com/watch?v=y-BInadG5WQ"><img loading="lazy" src="https://i.ytimg.com/vi/y-BInadG5WQ/maxresdefault.jpg" alt="Still from Fat Nick, New Opps"><span class="tag"><b>Fat Nick, “New Opps”</b>Director (as pmoney_official), 2.4M views. Animated with Harrison Fishman</span></a>
     <a style="--ar:.5625;display:block" href="https://www.youtube.com/watch?v=94gqSirHJxY"><video muted loop playsinline preload="none" data-poster="media/more_naruto.jpg" data-src="media/more_naruto.mp4" role="img" aria-label="Anime-style 3D character in a headband"></video><span class="tag"><b>Yung Iverson, “Naruto”</b>3D animation, 512K views</span></a>
     <div style="--ar:.5625"><video muted loop playsinline preload="none" data-poster="media/more_kayo.jpg" data-src="media/more_kayo.mp4" role="img" aria-label="Character with metallic dreads dancing in a shirt that says Not in the mood"></video><span class="tag"><b>Yung Kayo</b>Mascot, with Balfua</span></div>
     <div class="wide" style="--ar:1.047"><img loading="lazy" src="media/more_doss.jpg" alt="White T-shirt with a pencil drawing of a dog in headphones"><span class="tag"><b>Doss</b>T-shirt</span></div>
@@ -478,14 +483,14 @@ a:hover>.play{background:var(--sig);color:#000}
     <div style="--ar:.5625;--mar:.8"><video muted loop playsinline preload="none" style="object-position:50% 0" data-poster="media/more_nikki.jpg" data-src="media/more_nikki.mp4" role="img" aria-label="Green hooded DJ scratching a record on a party poster"></video><span class="tag"><b>Nikki Nair</b>Moving poster</span></div>
     <a style="--ar:1.7778;--mar:.8" href="https://www.youtube.com/watch?v=A6D_J37T5Ng"><video muted loop playsinline preload="none" data-poster="media/more_454.jpg" data-src="media/more_454.mp4" role="img" aria-label="The number 454 with angel wings and a halo"></video><span class="tag"><b>454, “Heaven”</b>Titles, with withworldone</span></a>
   </div>
-  <p class="also">Also: Pouya &amp; Boobie Lootaveli, <a href="https://www.youtube.com/watch?v=Y0nIXwjd2BI">“SIT UPS”</a> (edit, 4.8M views). Duck Sauce, <a href="https://www.youtube.com/watch?v=zlly-DkHwE8">“Clap Your Feet”</a> (motion graphics, directed by Harrison Fishman). Jaialai, <a href="https://www.youtube.com/watch?v=RvYX7leABiw">“For Today”</a> (director).</p>
+  <p class="also">Also: Pouya &amp; Boobie Lootaveli, <a href="https://www.youtube.com/watch?v=Y0nIXwjd2BI">“SIT UPS”</a> (edit, as pmoney_official, 4.8M views). Duck Sauce, <a href="https://www.youtube.com/watch?v=zlly-DkHwE8">“Clap Your Feet”</a> (motion graphics, directed by Harrison Fishman). Jaialai, <a href="https://www.youtube.com/watch?v=RvYX7leABiw">“For Today”</a> (director).</p>
 </section>
 
 <section class="block about" id="about">
   <h2>About</h2>
   <div><p>I’m Pedro. I’m Venezuelan, from Miami, and now I live in Los Angeles. I make videos and album covers for musicians, and also characters and stage visuals. My own band is animated, so I make the musicians too.</p>
-  <p>I studied film at Interlochen and then sculpture at RISD. Back in Miami I was part of Borscht Corp., where I helped start a collective called Bisque and directed videos for rappers from around there. My last real job was probably giving tours at the ICA Miami museum, and I think that’s cool.</p>
-  <p>Then I spent a few years in crypto, because the characters we made at AdWorld were NFTs. It was messy. I also learned how to run a team there and did an insane amount of 3D modeling and texturing.</p></div>
+  <p>I studied film at Interlochen and then sculpture at RISD. Back in Miami I was part of Borscht Corp., where I helped start a collective called Bisque and directed videos for rappers from around there.</p>
+  <p>Then I spent a few years in crypto, because the characters we made at AdWorld were NFTs. I learned how to run a team there and did an insane amount of 3D modeling and texturing.</p></div>
 </section>
 
 <section class="block hello" id="hello">
@@ -495,7 +500,7 @@ a:hover>.play{background:var(--sig);color:#000}
 </section>
 </main>
 
-<footer class="foot"><span>Pedro Bello, Los Angeles</span><a href="https://instagram.com/pedro.tqm">Instagram</a><a href="pedro_bello_cv.pdf">CV (PDF)</a><a href="https://pedrotqm.com">(Music)</a></footer>
+<footer class="foot"><span>Pedro Bello, Los Angeles</span><a href="https://instagram.com/pedro.tqm">Instagram</a><a href="pedro_bello_cv.pdf">CV (PDF)</a><a href="https://pedrotqm.com/music">(Music)</a></footer>
 
 <button class="motion" type="button" aria-pressed="false" aria-label="Pause the loops" title="Pause the loops"><svg class="stop" viewBox="0 0 18 18" aria-hidden="true"><path d="M3 2h4v14H3zM11 2h4v14h-4z"/></svg><svg class="go" viewBox="0 0 18 18" aria-hidden="true"><path d="M4 1.5v15l12-7.5z"/></svg></button>
 
@@ -514,6 +519,9 @@ a:hover>.play{background:var(--sig);color:#000}
   var posters=new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ if(e.target.dataset.poster) e.target.poster=e.target.dataset.poster; posters.unobserve(e.target); } }); },{rootMargin:'1400px 0px'});
   var play=new IntersectionObserver(function(es){ es.forEach(function(e){ e.target._near=e.isIntersecting; sync(e.target); }); },{rootMargin:'150px 0px'});
   vids.forEach(function(v){ v.muted=true; posters.observe(v); play.observe(v); });
+  // On a phone the film is as wide as the screen, so the button would sit on its player bar.
+  var film=document.querySelector('video[controls]');
+  if(film) new IntersectionObserver(function(es){ btn.classList.toggle('away',es[es.length-1].isIntersecting); },{rootMargin:'-90% 0px 0px 0px'}).observe(film);
   btn.addEventListener('click',function(){ paused=!paused; label(); vids.forEach(sync); });
   label();
 })();
